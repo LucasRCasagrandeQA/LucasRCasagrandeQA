@@ -1,6 +1,6 @@
 # Lucas Ricardo Casagrande
 
-**Analista de QA** · Palmas, TO
+**Analista de QA** · Palmas, TO, Brasil
 
 Testo sistemas da análise de requisitos ao parecer de qualidade. Tenho experiência em sistemas governamentais de alta criticidade (TRE-MT) e no lançamento de uma plataforma de startup. Automatizo testes de interface e de API com Playwright e TypeScript.
 
